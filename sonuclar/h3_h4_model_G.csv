@@ -1,0 +1,14 @@
+hedef,olcut,esik,YOLO_ile,dogru_kutularla
+H3,karakter_dogru_kutulama,>= 0.95,0.932,0.991
+H4,MAE_yukseklik_hata_px,<= 1 px,1.543,1.047
+H4,MAE_kalinlik_hata_px,<= 1 px,0.498,0.482
+H4,MAE_grup_ici_hata_px,<= 1 px,0.596,0.397
+H4,MAE_grup_arasi_hata_px,<= 1 px,2.438,0.972
+H4,karar_dogrulugu_tr_seridi,>= 0.85,0.743,0.906
+H4,karar_dogrulugu_kontrast,>= 0.85,0.930,0.920
+H4,karar_dogrulugu_yukseklik,>= 0.85,0.799,0.888
+H4,karar_dogrulugu_kalinlik,>= 0.85,0.956,0.966
+H4,karar_dogrulugu_aralik,>= 0.85,0.719,0.903
+H4,karar_dogrulugu_yazi_tipi,>= 0.85,0.769,0.833
+bilgi,plaka_tespit_orani,,0.883,1.000
+bilgi,olculebilen_orani,,0.927,

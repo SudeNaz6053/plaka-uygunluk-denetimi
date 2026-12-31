@@ -1,0 +1,16 @@
+﻿ozellik,olcu,referans,birim,kaynak,not
+Plaka,Genislik x yukseklik,520 x 110,mm,"md.33/1-b, Ek-5/A",Olcek: 520 mm = plaka genisligi
+Plaka,Bordur genisligi,5,mm,md.33/1-a,Cizimde dis cerceve 6 mm
+Plaka,Kabartma,1-3,mm,md.33/1-a,Goruntuden olculmez (kapsam disi)
+TR seridi,Genislik x yukseklik,40 x 100,mm,Ek-5/M,
+TR seridi,TR yazisi genislik x yukseklik,30 x 20,mm,Ek-5/M,"Alttan 20, ustten 60 mm"
+TR seridi,Renk,"Mavi; CIE x,y koseleri (0.078,0.171),(0.150,0.220),(0.210,0.160),(0.137,0.038); aydinlatma faktoru >= 0.01",-,Ek-7,Kamera kalibrasyonsuz -> HSV/Lab bandi ile yaklasik
+Zemin-yazi,Renk,"Beyaz zemin, siyah yazi",-,"md.35, Ek-7/A",Kontrast olcutu ile denetlenir
+Karakter,Yukseklik,77,mm,Ek-5/A-F,Ust/alt bosluk 6+10.5 mm
+Karakter,Genislik (kutu),36,mm,Ek-5/A-F,Harf ve rakam ayni; I ve 1 daha dar cizilir
+Karakter,Cizgi kalinligi,~10 (cizimden turetildi),mm,Ek-5 (harf cizimleri),Yonetmelikte sayi yok; Ek-5 ciziminde H govdesi 36 mm genislige olceklenince ~10 mm (oran ~0.13). Elle olcumle dogrulanacak
+Aralik,Grup ici karakter araligi,10,mm,Ek-5/A-F,
+Aralik,Gruplar arasi bosluk,"77/77, 54/54 veya 58/50",mm,Ek-5/A-F,"Formata gore, plaka_formatlari.yaml"
+Aralik,Sol bosluk (cerceve ici),50,mm,Ek-5/A-F,TR seridi bu alanda
+Aralik,Sag bosluk (cerceve ici),12,mm,Ek-5/A-F,
+Yazi tipi,Karakter seti,"A-Z (Q,W,X yok), 0-9; Turkce harf yok",-,Ek-5,"""4"" icin iki cizim var"

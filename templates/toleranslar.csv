@@ -1,0 +1,10 @@
+﻿olcut,referans,tolerans(+-),birim,gerekce
+Karakter yuksekligi,77,4,mm,"~5%; 200 px genislikte 1 px = 2.6 mm, +-1.5 px"
+Karakter genisligi,36,3,mm,I ve 1 haric
+Cizgi kalinligi orani (kalinlik/yukseklik),0.13,0.03,oran,Ek-5 harf ciziminden: H govdesi ~10 mm (36 mm genislige olceklenince) / 77 mm; elle olcumle dogrulanacak
+Grup ici aralik,10,3,mm,
+Gruplar arasi bosluk,formata gore,5,mm,
+TR seridi genislik,40,4,mm,
+TR seridi yukseklik,100,5,mm,
+Zemin-yazi kontrasti (Michelson),>=0.5,-,oran,Karartma/film tespiti; sentetik veriyle kalibre edilecek
+Yazi tipi benzerligi (sablon eslesme skoru),>=0.70,-,skor,Sentetik veriyle kalibre edilecek

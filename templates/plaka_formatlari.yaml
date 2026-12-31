@@ -1,0 +1,189 @@
+kaynak: Araclarin Satis, Devir ve Tescil Hizmetlerinin Yurutulmesi Hakkinda Yonetmelik
+  (RG 31.01.2018/30318; son degisiklik RG 09.04.2026/33219), md.33, Ek-5/A-F, Ek-5/M
+plaka_mm:
+- 520
+- 110
+formatlar:
+  5/A:
+    format: 2-2-3
+    ornek: 34 AB 123
+    gruplar:
+    - 2
+    - 2
+    - 3
+    grup_bosluklari_mm:
+    - 77
+    - 77
+    karakter_kutulari_x_mm:
+    - - 56
+      - 92
+    - - 102
+      - 138
+    - - 215
+      - 251
+    - - 261
+      - 297
+    - - 374
+      - 410
+    - - 420
+      - 456
+    - - 466
+      - 502
+    karakter_y_mm:
+    - 16.5
+    - 93.5
+  5/B:
+    format: 2-1-4
+    ornek: 34 A 1234
+    gruplar:
+    - 2
+    - 1
+    - 4
+    grup_bosluklari_mm:
+    - 77
+    - 77
+    karakter_kutulari_x_mm:
+    - - 56
+      - 92
+    - - 102
+      - 138
+    - - 215
+      - 251
+    - - 328
+      - 364
+    - - 374
+      - 410
+    - - 420
+      - 456
+    - - 466
+      - 502
+    karakter_y_mm:
+    - 16.5
+    - 93.5
+  5/C:
+    format: 2-3-2
+    ornek: 34 ABC 12
+    gruplar:
+    - 2
+    - 3
+    - 2
+    grup_bosluklari_mm:
+    - 77
+    - 77
+    karakter_kutulari_x_mm:
+    - - 56
+      - 92
+    - - 102
+      - 138
+    - - 215
+      - 251
+    - - 261
+      - 297
+    - - 307
+      - 343
+    - - 420
+      - 456
+    - - 466
+      - 502
+    karakter_y_mm:
+    - 16.5
+    - 93.5
+  5/D:
+    format: 2-2-4
+    ornek: 34 AB 1234
+    gruplar:
+    - 2
+    - 2
+    - 4
+    grup_bosluklari_mm:
+    - 54
+    - 54
+    karakter_kutulari_x_mm:
+    - - 56
+      - 92
+    - - 102
+      - 138
+    - - 192
+      - 228
+    - - 238
+      - 274
+    - - 328
+      - 364
+    - - 374
+      - 410
+    - - 420
+      - 456
+    - - 466
+      - 502
+    karakter_y_mm:
+    - 16.5
+    - 93.5
+  5/E:
+    format: 2-1-5
+    ornek: 34 A 12345
+    gruplar:
+    - 2
+    - 1
+    - 5
+    grup_bosluklari_mm:
+    - 58
+    - 50
+    karakter_kutulari_x_mm:
+    - - 56
+      - 92
+    - - 102
+      - 138
+    - - 196
+      - 232
+    - - 282
+      - 318
+    - - 328
+      - 364
+    - - 374
+      - 410
+    - - 420
+      - 456
+    - - 466
+      - 502
+    karakter_y_mm:
+    - 16.5
+    - 93.5
+  5/F:
+    format: 2-3-3
+    ornek: 34 ABC 123
+    gruplar:
+    - 2
+    - 3
+    - 3
+    grup_bosluklari_mm:
+    - 58
+    - 50
+    karakter_kutulari_x_mm:
+    - - 56
+      - 92
+    - - 102
+      - 138
+    - - 196
+      - 232
+    - - 242
+      - 278
+    - - 288
+      - 324
+    - - 374
+      - 410
+    - - 420
+      - 456
+    - - 466
+      - 502
+    karakter_y_mm:
+    - 16.5
+    - 93.5
+tr_seridi:
+  x_mm:
+  - 6
+  - 46
+  yukseklik_mm: 100
+  TR_yazi_genislik_mm: 30
+  TR_yazi_yukseklik_mm: 20
+  TR_alttan_mm: 20
+  TR_ustten_mm: 60

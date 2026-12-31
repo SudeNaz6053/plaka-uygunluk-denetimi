@@ -1,0 +1,12 @@
+model,test_kumesi,sinif,olcut,esik,deger,sonuc
+model_G,CD-LP Test (600 goruntu),plaka,mAP@0.5,>=0.90,0.99,tuttu
+model_G,CD-LP Test (600 goruntu),plaka,mAP@0.5:0.95,,0.805,bilgi
+model_G,Roboflow test (42 goruntu),tr_seridi,mAP@0.5,>=0.85,1.00,tuttu
+model_G,Roboflow test (42 goruntu),karakter,mAP@0.5,>=0.85,0.99,tuttu
+model_G,Roboflow test (42 goruntu),tumu,mAP@0.5:0.95,,0.861,bilgi
+model_GS,CD-LP Test (600 goruntu),plaka,mAP@0.5,>=0.90,0.99,tuttu
+model_GS,CD-LP Test (600 goruntu),plaka,mAP@0.5:0.95,,0.807,bilgi
+model_GS,Roboflow test (42 goruntu),tr_seridi,mAP@0.5,>=0.85,1.00,tuttu
+model_GS,Roboflow test (42 goruntu),karakter,mAP@0.5,>=0.85,0.99,tuttu
+model_GS,Roboflow test (42 goruntu),tumu,mAP@0.5,,0.997,bilgi
+model_GS,Roboflow test (42 goruntu),tumu,mAP@0.5:0.95,,0.859,bilgi
